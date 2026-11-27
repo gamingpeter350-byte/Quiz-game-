@@ -1,0 +1,6 @@
+{
+  "name": "Numina — Number Guessing & Quiz Game",
+  "description": "A tactile number guessing and trivia quiz game with visual range tracking, smart hints, streak multipliers, and a combined gauntlet mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
